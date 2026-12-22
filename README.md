@@ -1,6 +1,6 @@
 # Cartouche
 
-**Proof-carrying cartography and x-dimensional visual exploration for [Rezono](https://github.com/rezono-lang/rezono).**
+**Proof-carrying cartography and x-dimensional visual exploration for [Rezono](https://code.rezono.org).**
 
 Cartouche renders verifiable Rezono publications in one serene visual language — **Swisstopo Matte Archival Relief** (plus perceptual `OKLCH` **Obsidian Night** and **Forced Colors**) — with **zero client-side computation** and **verifiable witness references per mark** checked against Rezono's manifest and reader.
 
